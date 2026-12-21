@@ -27,7 +27,6 @@ Before moving into databases I worked on high-energy physics simulations, includ
 
 <p align="left">
   <img alt="Oracle" src="https://img.shields.io/badge/Oracle_19c-F80000?style=for-the-badge&logo=oracle&logoColor=white" />
-  <img alt="Exadata" src="https://img.shields.io/badge/Exadata-C74634?style=for-the-badge&logo=oracle&logoColor=white" />
   <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img alt="Patroni" src="https://img.shields.io/badge/Patroni-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
   <img alt="SQL Server" src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
