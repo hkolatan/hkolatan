@@ -10,10 +10,10 @@ I am a Database Administrator Specialist at **Kredi Kayıt Bürosu (KKB)**, the 
 
 **What I work on**
 
-- **Oracle 19c on Exadata X9M / X10M**: health checks, maintenance, cell operations, disk replacements and Oracle Support SRs
-- **PostgreSQL**: Patroni HA clusters and standalone servers, with pgBackRest backups and regular restore testing
-- **Other platforms**: day-to-day operations on SQL Server, Vertica and MySQL
-- **Compliance**: preparing responses to audit requests and keeping processes aligned with regulations
+- **Oracle 19c on Exadata**: administration and maintenance
+- **PostgreSQL**: high-availability clusters, backup and recovery
+- **Other platforms**: SQL Server, Vertica and MySQL operations
+- **Compliance**: audit and regulatory processes
 
 **Education**
 
